@@ -24,7 +24,7 @@ workflows:
         - 'actions/dependency-review-action@v5.0.1'
     '.github/workflows/update-flake-lock.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'determinatesystems/determinate-nix-action@v3.24.4'
+        - 'determinatesystems/determinate-nix-action@v3.24.5'
         - 'determinatesystems/update-flake-lock@v29'
 dependencies:
     'actions/checkout@v7.0.1':
@@ -74,9 +74,9 @@ dependencies:
         commit: 'sha1-6929a9a6d1807689191dcc8bbe62b54d70a32b42'
         owner_id: 957246
         repo_id: 258052107
-    'determinatesystems/determinate-nix-action@v3.24.4':
-        ref: 'v3.24.4'
-        commit: 'sha1-dc616ff0f765e3d16f5719801515cdfbddd37cd2'
+    'determinatesystems/determinate-nix-action@v3.24.5':
+        ref: 'v3.24.5'
+        commit: 'sha1-d807decd753207f0fad037e6bef17ded35c92b04'
         owner_id: 80991770
         repo_id: 983748827
         uses:

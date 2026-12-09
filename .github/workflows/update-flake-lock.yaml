@@ -26,7 +26,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7.0.1
       - name: Install Determinate Nix
-        uses: DeterminateSystems/determinate-nix-action@v3.24.4
+        uses: DeterminateSystems/determinate-nix-action@v3.24.5
       - name: Update Flake Lock
         uses: DeterminateSystems/update-flake-lock@v29
         with:
