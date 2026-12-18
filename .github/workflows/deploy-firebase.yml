@@ -50,7 +50,7 @@ jobs:
           VITE_GIT_COMMIT_SHA_8_CHAR: ${{ steps.set-build-information.outputs.commit_sha_8_char }}
 
       - name: Deploy Preview to Firebase Hosting
-        uses: FirebaseExtended/action-hosting-deploy@v0.11.0
+        uses: FirebaseExtended/action-hosting-deploy@v0.12.0
         with:
           repoToken: ${{ secrets.GITHUB_TOKEN }}
           firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
@@ -85,7 +85,7 @@ jobs:
           VITE_GIT_COMMIT_SHA_8_CHAR: ${{ steps.set-build-information.outputs.commit_sha_8_char }}
 
       - name: Deploy Live Site to Firebase Hosting
-        uses: FirebaseExtended/action-hosting-deploy@v0.11.0
+        uses: FirebaseExtended/action-hosting-deploy@v0.12.0
         with:
           repoToken: ${{ secrets.GITHUB_TOKEN }}
           firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}

@@ -9,7 +9,7 @@ workflows:
     '.github/workflows/deploy-firebase.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v7.2.0'
-        - 'firebaseextended/action-hosting-deploy@v0.11.0'
+        - 'firebaseextended/action-hosting-deploy@v0.12.0'
     '.github/workflows/deploy-github-pages.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/configure-pages@v6.0.0'
@@ -97,9 +97,9 @@ dependencies:
             - 'juliangruber/read-file-action@271ff311a4947af354c6abcd696a306553b9ec18'
             - 'pedrolamas/handlebars-action@2995d7eadacbc8f2f6ab8431a01d84a5fa3b8bb4'
             - 'peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1'
-    'firebaseextended/action-hosting-deploy@v0.11.0':
-        ref: 'v0.11.0'
-        commit: 'sha1-500ac625ca2dd40cbd15f7659af953801858032a'
+    'firebaseextended/action-hosting-deploy@v0.12.0':
+        ref: 'v0.12.0'
+        commit: 'sha1-29553fc0f0df023a63adbadd02d89f8e4011932a'
         owner_id: 42357678
         repo_id: 290288569
     'juliangruber/read-file-action@271ff311a4947af354c6abcd696a306553b9ec18':
